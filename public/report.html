@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicFix - Report Issue</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">🏙️ CivicFix</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="report.html">Report Issue</a>
+            <a href="map.html">View Map</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+    </nav>
+
+    <div class="form-container">
+        <h2>📸 Report an Issue</h2>
+
+        <div class="form-group">
+            <label>Upload Photo</label>
+            <input type="file" id="image" accept="image/*">
+            <div class="ai-result" id="ai-result">
+                <strong>🤖 AI Detected:</strong>
+                <p id="ai-category"></p>
+                <p id="ai-description"></p>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Issue Title</label>
+            <input type="text" id="title" placeholder="e.g. Big pothole on main road">
+        </div>
+
+        <div class="form-group">
+            <label>Category</label>
+            <select id="category">
+        <option value="">-- AI will detect or select manually --</option>
+        <option value="Pothole">🕳️ Pothole</option>
+        <option value="Water Leakage">💧 Water Leakage</option>
+        <option value="Streetlight">💡 Streetlight</option>
+        <option value="Garbage">🗑️ Garbage</option>
+        <option value="Road Damage">🛣️ Road Damage</option>
+        <option value="Other">🔧 Other</option>
+      </select>
+        </div>
+
+        <div class="form-group">
+            <label>Description</label>
+            <textarea id="description" rows="3" placeholder="Describe the issue..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>📍 Location</label>
+            <input type="text" id="address" placeholder="Getting your location...">
+            <input type="hidden" id="latitude">
+            <input type="hidden" id="longitude">
+            <button onclick="getLocation()" style="margin-top:8px; padding:8px 16px; background:#1a73e8; color:white; border:none; border-radius:20px; cursor:pointer;">
+        📍 Get My Location
+      </button>
+        </div>
+
+        <button class="submit-btn" onclick="submitIssue()">
+      🚀 Submit Issue
+    </button>
+
+        <div id="success-msg" style="display:none; margin-top:15px; 
+      background:#d4edda; padding:15px; border-radius:8px; color:#155724; text-align:center;">
+            ✅ Issue reported successfully!
+            <a href="index.html">Go to Home</a>
+        </div>
+    </div>
+
+    <script src="js/report.js"></script>
+</body>
+
+</html>

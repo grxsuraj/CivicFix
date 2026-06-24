@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicFix - Report Community Issues</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">🏙️ CivicFix</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="report.html">Report Issue</a>
+            <a href="map.html">View Map</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Your Voice. Your City. 🏙️</h1>
+        <p>Report community issues, track progress, and make your neighborhood better!</p>
+        <div class="hero-buttons">
+            <a href="report.html" class="btn-primary">Report an Issue 📸</a>
+            <a href="map.html" class="btn-secondary">View Issues Map 🗺️</a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-card">
+            <h2 id="total">0</h2>
+            <p>Total Issues</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="pending">0</h2>
+            <p>Pending</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="in_progress">0</h2>
+            <p>In Progress</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="resolved">0</h2>
+            <p>Resolved ✅</p>
+        </div>
+    </section>
+
+    <!-- Recent Issues -->
+    <section class="recent">
+        <h2>Recent Issues</h2>
+        <div id="issues-list"></div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
